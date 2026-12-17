@@ -1,14 +1,23 @@
-# Welcome to your Lovable project
+# The Memory Keep
+
+Build awesome,professional,modern,unique and animated landing page for this website
+MemoryVault is a private, consent-first personal memory archive where users save and organize photos and video links (via external URLs like Google Drive, YouTube, Instagram, TikTok, and Vimeo), group them into collections, and share them with explicit recipient approval (VIEW-only, revocable anytime) without exposing private memories to admins or third parties.
+
+Dominating colors:
+
+
+
+Light mode: Warm alabaster #f6f5f1 background with bronze-gold #9a7a52 primary accent and #1f2420 charcoal text.
 
 This project was built with [Lovable](https://lovable.dev).
 
 ## Build with Lovable
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+Continue developing this project in the [Lovable editor](https://lovable.dev/projects/99bd5d40-4dde-414c-a6a4-85c45ba9c086).
 
 - **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+- **Stay in sync**: every change made in Lovable is committed straight to this repository.
+- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
 
 ## Development
 
@@ -20,10 +29,3 @@ cd <repository-name>
 npm i
 npm run dev
 ```
-
-## Built with
-
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
